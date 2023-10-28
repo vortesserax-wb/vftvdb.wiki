@@ -1,6 +1,6 @@
 {|
 ! ontology name
-! colspan=2 | local
+! colspan="2" | local
 |-
 ! wikibase:commonsMedia
 | 

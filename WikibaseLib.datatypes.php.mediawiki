@@ -3,7 +3,7 @@
 ! colspan="2" | local
 |-
 ! wikibase:commonsMedia
-| [wikibase:commonsMedia]
+| [[wikibase:commonsMedia|wiki]]
 | 
 |-
 ! wikibase:wikibase‐property

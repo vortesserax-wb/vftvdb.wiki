@@ -10,3 +10,7 @@
 | [[wikibase:wikibase‐property|wiki]]
 | 
 |}
+
+| foo | bar |
+| --- | --- |
+| baz | bim |

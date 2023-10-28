@@ -1,5 +1,12 @@
 {|
-| test
+! ontology name
+! colspan=2 | local
 |-
-| test
+! wikibase:commonsMedia
+| 
+| 
+|-
+! wikibase:wikibase‐property
+| 
+| 
 |}

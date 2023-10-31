@@ -1,13 +1,13 @@
 {|
 ! SLP1:
 ! colspan="2" | local
-! 
+! viewable
 ! colspan="3" | original
 |-
 ! anurADA
 | 
 | 
-| [//github.com/vortesserax-wb/vftvdb/blob/main/csl-orig/v00/csl-data/MWScan/2020/orig/mw.txt.001#L25967 ???]
+| [//github.com/vortesserax-wb/viewable/commit/b5ca2cd87081033c88b66b2c35e033a1fdb43199#r131375959 commit diff comment]
 | 
 | 
 | 
